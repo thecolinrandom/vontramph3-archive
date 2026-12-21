@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Squarespace Inc/Squarespace 6//v6//EN
+BEGIN:VEVENT
+UID:6952ae6e90bd1d57bc42b37d@squarespace.com
+DTSTAMP:20260518T235322Z
+DTSTART:20260607T003500Z
+DTEND:20260607T090900Z
+SUMMARY:VTH3 Trail #094: The Cockturnal Shift 2 - Cockturnal Emissions
+GEO:40.720756;-74.000761
+LOCATION:Olde Northender Pub\, 23 North Street\, Burlington\, VT\, 05401\, 
+ United States
+END:VEVENT
+END:VCALENDAR

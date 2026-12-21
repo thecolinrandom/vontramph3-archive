@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Squarespace Inc/Squarespace 6//v6//EN
+BEGIN:VEVENT
+UID:63f54d449bd62e21a5ae3a1b@squarespace.com
+DTSTAMP:20230429T121807Z
+DTSTART:20230506T170000Z
+DTEND:20230506T210000Z
+SUMMARY:VTH3 Trail #031: Hashers Not Trashers 2: Plogging in Public: A Gree
+ n Up Day Adventure &amp\; Just Hannah’s Virgin Lay
+GEO:44.468949;-73.174853
+LOCATION:Next to Higher Ground\, 1216 U.S. Rte 2\, South Burlington\, VT\, 
+ 05403\, United States
+END:VEVENT
+END:VCALENDAR

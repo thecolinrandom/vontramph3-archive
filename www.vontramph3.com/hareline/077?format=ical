@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Squarespace Inc/Squarespace 6//v6//EN
+BEGIN:VEVENT
+UID:67dc23fff3ae2d6eb0e063db@squarespace.com
+DTSTAMP:20250923T161215Z
+DTSTART:20251004T170000Z
+DTEND:20251004T210000Z
+SUMMARY:VTH3 Trail #077: The Horsepocalypse is Here
+GEO:40.720756;-74.000761
+LOCATION:Allen Brook Nature Trail Parking Lot\, 39 North Williston Road\, W
+ illiston\, VT\, 05495\, United States
+END:VEVENT
+END:VCALENDAR

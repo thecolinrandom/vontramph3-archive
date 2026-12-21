@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Squarespace Inc/Squarespace 6//v6//EN
+BEGIN:VEVENT
+UID:6a667df5cade7f0bc11bf0ec@squarespace.com
+DTSTAMP:20260726T214023Z
+DTSTART:20260903T223000Z
+DTEND:20260903T233000Z
+SUMMARY:Drinking Practice: Demolition Derby and Drinks 💥🚗
+GEO:40.720756;-74.000761
+LOCATION:Champlain Valley Fair\, 105 Pearl Street\, Essex Junction\, VT\, 0
+ 5452\, United States
+END:VEVENT
+END:VCALENDAR
